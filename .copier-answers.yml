@@ -1,0 +1,16 @@
+# Changes here will be overwritten by Copier
+_commit: 4.3.0
+_src_path: https://github.com/hyperrealist/python-copier-template
+author_email: ''
+author_name: ''
+description: test2
+distribution_name: test2
+docker: false
+docs_type: README
+git_platform: github.com
+github_org: test-tokenless-codecov-dls
+package_name: test2
+pypi: false
+repo_name: test2
+strict_typing: true
+type_checker: pyright
